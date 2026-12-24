@@ -163,6 +163,10 @@ flowchart LR
   iphone --> imac["2013<br>iMac, Intel"]
   imac --> mac["2026<br>macOS,<br>Apple silicon"]
   shelf["2021<br>The 3D shelf"] --> mac
+  %% Two hidden boxes keep the last one clear of the buttons of GitHub
+  imac ~~~ above["<br>"]:::hidden
+  shelf ~~~ below["<br><br><br><br>"]:::hidden
+  classDef hidden opacity:0
 ```
 
 It starts with SMS Plus 0.9.4a, an emulator for DOS that Charles MacDonald
