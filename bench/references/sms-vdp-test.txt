@@ -1,0 +1,125 @@
+# SPDX-FileCopyrightText: 2026 Olivier Parra
+# SPDX-License-Identifier: MIT
+#
+# The reference of sms-vdp-test, written by python3 bench/bench.py record.
+# After the blank line: for each page, its frame and the CRC-32 of its picture, then its text.
+file    SMSVDPTest-SMS-1.31.zip
+sha256  6b8f113e54c084d542ae2f87951451724b4dfa85eae95f3b9a5121e6b1bd1179
+frames  1790
+keys    300:1,600:1,900:1,1200:1,1500:1
+pages   590,890,1190,1490,1790
+
+590 ba7e075b
+ SMS VDP data test
+ Normal read/write:      Ok.
+ Read after code1 wr:    Ok.
+ Read after code2 wr:    Ok.
+ Read after code3 wr:    Ok.
+ Write after code0 wr:   Ok.
+ Write after code2 wr:   Ok.
+ Write after code3 wr:   Ok.
+ Mixed read/write:       Ok.
+ VRAM wr set VDPbuffer:  Error.
+ CRAM wr set VDPbuffer:  Error.
+ 1byte wr sets rd adr:   Error.
+ 1byte wr sets wr adr:   Error.
+ 1byte wr keeps wr mode: Ok.
+ Address wraps at $3FFF: Ok.
+ VRAM & CRAM share adr:  Ok.
+ Rd VDPCtrl reset latch: Ok.
+ Rd VDPData reset latch: Ok.
+ Wr VDPData reset latch: Ok.
+ Unused regs, no effect: Ok.
+ Push any button to continue!
+890 a49424bb
+ SMS VDP misc test
+ VCounter values: NTSC Ok.
+ HCounter keeps value: Error.
+ HC change on TH 0->1: Error.
+ HCounter correct:     Error.
+ VCounter chg time:    Error.
+ VDP Register mirrors: Ok.
+ VDP data mirrors:     Error.
+ VDP ctrl mirrors:     Error.
+ VCounter mirrors:     Error.
+ HCounter mirrors:     Error.
+ Frame IRQ VCount:     Ok.
+ Frame IRQ HCount:     Error.
+ Line IRQ VCount:      Error.
+ Line IRQ HCount:      Error.
+ VINT flag HCount:     Error.
+ VINT flag keept:      Ok.
+ Push any button to continue!
+1190 65b61b6f
+ SMS VDP sprite test
+ No sprite collision:  Ok.
+ No disp, no spr col:  Ok.
+ 9th sprite no col:    Ok.
+ Transp pixl, no col:  Ok.
+ Offscreen X, no col:  Ok.
+ Offscreen Y, col:     Error.
+ Sprite collision:     Ok.
+ Colflag keept in vbl: Ok.
+ Spr col behind tile:  Error.
+ Spr col correct line: Ok.
+ Spr col many lines:   Ok.
+ Spr col correct HC:   Error.
+ No sprite overflow:   Error.
+ No disp, spr ovr:     Ok.
+ Offscreen Y, no ovr:  Error.
+ Sprite overflow:      Ok.
+ Ovrflag keept in vbl: Ok.
+ Spr ovr correct line: Error.
+ Spr ovr many lines:   Error.
+ Spr ovr correct HC:   Error.
+ Push any button to continue!
+1490 f949c3df
+  # Testing X-Scroll latchtime
+  # Column should be straight
+  #
+  #
+  #
+  #
+  #
+  #
+  #
+  #
+  #
+  #
+  #
+  #
+  #
+  #
+  #
+  #
+  #
+  #
+  #
+  #
+  #
+  #
+1790 878ecec4
+ HCounter Values:
+ 66 72 72 72 72 72 72 72 72 72
+ 72 72 72 72 72 72 72 72 72 72
+ 72 72 72 72 72 72 72 72 72 72
+ 72 72 72 72 72 72 72 72 72 72
+ 72 72 72 72 72 72 72 72 72 72
+ 72 72 72 72 72 72 72 72 72 72
+ 72 72 72 72 72 72 72 72 72 72
+ 72 72 72 72 72 72 72 72 72 72
+ 72 72 72 72 72 72 72 72 72 72
+ 72 72 72 72 72 72 72 72 72 72
+ 72 72 72 72 72 72 72 72 72 72
+ 72 72 72 72 72 72 72 72 72 72
+ 72 72 72 72 72 72 72 72 72 72
+ 72 72 72 72 72 72 72 72 72 72
+ 72 72 72 72 72 72 72 72 72 72
+ 72 72 72 72 72 72 72 72 72 72
+ 72 72 72 72 72 72 72 72 72 72
+ 72 72 72 72 72 72 72 72 72 72
+ 72 72 72 72 72 72 72 72 72 72
+ 72 72 72 72 72 72 72 72 72 72
+ 72 72 72 72 72 72 72 72 72 72
+ 72 72 72 72 72 72 72 72 72 72
+ 72 72 72 72 72 72 72 72 72

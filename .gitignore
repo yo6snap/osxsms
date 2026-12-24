@@ -1,0 +1,37 @@
+# SPDX-FileCopyrightText: 2026 Olivier Parra
+# SPDX-FileContributor: Claude (Anthropic)
+# SPDX-License-Identifier: MIT
+
+# Finder
+.DS_Store
+
+# Xcode: personal window state, breakpoints and schemes
+xcuserdata/
+*.xcodeproj/xcshareddata/xcschemes/
+
+# Build products
+build/
+DerivedData/
+.build/
+
+# What demo/configure finds
+demo/config.mk
+
+# Games never enter this repository
+*.sms
+*.gg
+*.sg
+*.zip
+
+# Neither do covers. The pictures of the project have three places
+*.jpg
+*.jpeg
+*.png
+*.tif
+*.tiff
+*.acorn
+*.psd
+!bench/**/*.png
+!docs/**/*.jpg
+!docs/**/*.png
+!Shelf/Assets/**/*.png

@@ -1,0 +1,7 @@
+# SPDX-FileCopyrightText: 2026 Olivier Parra
+# SPDX-FileContributor: Claude (Anthropic)
+# SPDX-License-Identifier: MIT
+
+# Several files of the core have the line ends of DOS, as they came. Git keeps
+# every byte, whatever the settings of the person who clones or commits.
+* -text

@@ -1,0 +1,70 @@
+# SPDX-FileCopyrightText: 2026 Olivier Parra
+# SPDX-License-Identifier: MIT
+#
+# The reference of copper, written by python3 bench/bench.py record.
+# After the blank line: each frame, the CRC-32 of its picture and the CRC-32 of its sound.
+file    copper.sms
+sha256  b86ea08e6cf521a577c8e90d1a8e6c3da161bf018e62b0b6da25fd22f0eecceb
+frames  60
+keys
+
+1 9fb8bb1e e2ba43be
+2 9fb8bb1e e2ba43be
+3 9fb8bb1e e2ba43be
+4 9fb8bb1e e2ba43be
+5 9fb8bb1e e2ba43be
+6 9fb8bb1e e2ba43be
+7 9fb8bb1e e2ba43be
+8 9fb8bb1e e2ba43be
+9 9fb8bb1e e2ba43be
+10 9fb8bb1e e2ba43be
+11 bf0dd48a e2ba43be
+12 bf0dd48a e2ba43be
+13 bf0dd48a e2ba43be
+14 bf0dd48a e2ba43be
+15 bf0dd48a e2ba43be
+16 bf0dd48a e2ba43be
+17 bf0dd48a e2ba43be
+18 bf0dd48a e2ba43be
+19 bf0dd48a e2ba43be
+20 bf0dd48a e2ba43be
+21 bf0dd48a e2ba43be
+22 bf0dd48a e2ba43be
+23 bf0dd48a e2ba43be
+24 bf0dd48a e2ba43be
+25 bf0dd48a e2ba43be
+26 bf0dd48a e2ba43be
+27 bf0dd48a e2ba43be
+28 bf0dd48a e2ba43be
+29 bf0dd48a e2ba43be
+30 bf0dd48a e2ba43be
+31 bf0dd48a e2ba43be
+32 bf0dd48a e2ba43be
+33 bf0dd48a e2ba43be
+34 bf0dd48a e2ba43be
+35 bf0dd48a e2ba43be
+36 bf0dd48a e2ba43be
+37 bf0dd48a e2ba43be
+38 bf0dd48a e2ba43be
+39 bf0dd48a e2ba43be
+40 bf0dd48a e2ba43be
+41 bf0dd48a e2ba43be
+42 bf0dd48a e2ba43be
+43 bf0dd48a e2ba43be
+44 bf0dd48a e2ba43be
+45 bf0dd48a e2ba43be
+46 bf0dd48a e2ba43be
+47 bf0dd48a e2ba43be
+48 bf0dd48a e2ba43be
+49 bf0dd48a e2ba43be
+50 bf0dd48a e2ba43be
+51 bf0dd48a e2ba43be
+52 bf0dd48a e2ba43be
+53 bf0dd48a e2ba43be
+54 bf0dd48a e2ba43be
+55 bf0dd48a e2ba43be
+56 bf0dd48a e2ba43be
+57 bf0dd48a e2ba43be
+58 bf0dd48a e2ba43be
+59 bf0dd48a e2ba43be
+60 bf0dd48a e2ba43be

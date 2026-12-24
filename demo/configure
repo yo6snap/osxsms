@@ -1,0 +1,51 @@
+#!/bin/sh
+# SPDX-FileCopyrightText: 2026 Olivier Parra
+# SPDX-FileContributor: Claude (Anthropic)
+# SPDX-License-Identifier: MIT
+
+# Finds the tools that build copper.sms, and writes their names in config.mk.
+
+usage() {
+    cat <<END
+Usage: ./configure [NAME=command]...
+
+  PYTHON   Python 3.8 or later          python3
+  AS       the Z80 assembler of SDCC    sdasz80
+  LD       its linker                   sdldz80
+
+Example: ./configure PYTHON=/usr/local/bin/python3
+END
+}
+
+fail() {
+    echo "configure: $*" >&2
+    exit 1
+}
+
+cd "$(dirname "$0")" || exit 1
+PYTHON=python3 AS=sdasz80 LD=sdldz80
+for argument; do
+    case $argument in
+    PYTHON=*) PYTHON=${argument#*=} ;;
+    AS=*) AS=${argument#*=} ;;
+    LD=*) LD=${argument#*=} ;;
+    -h | --help) usage; exit ;;
+    *) usage >&2; exit 2 ;;
+    esac
+done
+
+echo "Python:    $(command -v "$PYTHON")"
+echo "assembler: $(command -v "$AS")"
+echo "linker:    $(command -v "$LD")"
+"$PYTHON" -c 'import sys; sys.exit(sys.version_info < (3, 8))' 2>/dev/null ||
+    fail "Python 3.8 or later is missing: https://www.python.org"
+command -v "$AS" >/dev/null && command -v "$LD" >/dev/null ||
+    fail "SDCC is missing: brew install sdcc, apt install sdcc, or https://sdcc.sourceforge.net"
+
+cat >config.mk <<END
+# configure wrote this file.
+PYTHON = $PYTHON
+AS = $AS
+LD = $LD
+END
+echo "Now: make"

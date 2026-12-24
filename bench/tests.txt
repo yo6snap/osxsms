@@ -1,0 +1,125 @@
+# SPDX-FileCopyrightText: 2026 Olivier Parra
+# SPDX-FileContributor: Claude (Anthropic)
+# SPDX-License-Identifier: MIT
+#
+# The tests of the bench, one block each. Their files are not in the
+# repository: python3 tools/fetch.py downloads them and checks their SHA-256.
+# A program of our own is in the repository: "program" gives its place in this
+# folder, instead of "file", "sha256" and "url".
+#
+# zex NAME      a CP/M program that tests the Z80 alone, run by zex.c.
+# game NAME     a game played by play.c, for "frames" frames, with "keys".
+#               Several "keys" lines make one list. Their syntax is at the top
+#               of play.c.
+# screen NAME   a program that writes its results on the screen, played like a
+#               game. "pages" lists the frames where its text is read.
+#
+# The references of a test are in references/NAME.txt, written by
+# python3 bench/bench.py record NAME.
+
+zex     zexdoc
+title   ZEXDOC, by Frank D. Cringle, 1994: the Z80 and its documented flags
+file    zexdoc.com
+sha256  34923a7ed82285d3038b2d54bd64899e12173eebb61f9d07b4fc72e78af2ae8f
+url     https://raw.githubusercontent.com/agn453/ZEXALL/8f71d418bae69a476a5a0e5c6e122c8801b8d9f4/zexdoc.com
+
+zex     zexall
+title   ZEXALL, by Frank D. Cringle, 1994: the Z80 and all its flags
+file    zexall.com
+sha256  6e2da55147a04f28d303d5da6a1e6b771557ac244653590a0f24a2d39c8537e8
+url     https://raw.githubusercontent.com/agn453/ZEXALL/8f71d418bae69a476a5a0e5c6e122c8801b8d9f4/zexall.com
+
+# Button 1 starts the tests of the Master System, then turns the pages: the
+# ports, the counters and the interrupts, the sprites, the X scroll, and the
+# values of the H counter.
+
+screen  sms-vdp-test
+title   SMS VDP Test 1.31, by FluBBa, 2009: the video chip
+file    SMSVDPTest-SMS-1.31.zip
+sha256  6b8f113e54c084d542ae2f87951451724b4dfa85eae95f3b9a5121e6b1bd1179
+url     https://www.smspower.org/uploads/Homebrew/SMSVDPTest-SMS-1.31.zip
+frames  1790
+keys    300:1,600:1,900:1,1200:1,1500:1
+pages   590,890,1190,1490,1790
+
+# A program of our own: two colors change on every line, one in each palette.
+# From a sunset to the next one.
+
+game    sky
+title   Sky, for this bench, 2026: a dusk whose color changes on every line
+program sky/sky.ihx
+frames  1560
+keys
+
+# Another one: one color changes on every line, the one of the backdrop.
+
+game    copper
+title   Copper, for this bench, 2026: copper bars behind a ball
+program copper/copper.ihx
+frames  60
+keys
+
+# The games are free homebrew games, from the site of SMS Power.
+
+game    bara-buru
+title   Bara Burū 1.00, by Kagesan, 2016
+file    BaraBuru-SMS-1.00.zip
+sha256  e58dc83deae016ec58faf289a76ec267e73b5814c564786c3cc4bbd196f0520b
+url     https://www.smspower.org/uploads/Homebrew/BaraBur%C5%AB-SMS-1.00.zip
+frames  3600
+# Start, then fire, jump, and run left and right until the game is over, and
+# again in a new game. Pause at 1600, play again at 1700.
+keys    420:2
+keys    900-3500/24:1,900-3500/90:2
+keys    950-1100:r,1150-1300:l,1350-1500:r,1550-1700:l,1750-1900:r,1950-2100:l
+keys    2150-2300:r,2350-2500:l,2550-2700:r,2750-2900:l,2950-3100:r,3150-3300:l
+keys    1600:p,1700:p
+
+game    heroes-against-demons
+title   Heroes Against Demons 1.04b, by ichigo and LOVEPENGUIN, 2020
+file    HeroesAgainstDemons-SMS-1.04b.zip
+sha256  0bf9beac5b8bc4536e5f88475a87466ebe1ad8dabe2d5f980e5de89fcceab9ba
+url     https://www.smspower.org/uploads/Homebrew/HeroesAgainstDemons-SMS-1.04b.zip
+frames  3600
+# Start and choose the crusader. Then the cursor wanders and swaps gems.
+keys    420:2,760:2,1000:1
+keys    1300-3500/80:1,1340-3500/120:r,1360-3500/200:d,1380-3500/280:l
+keys    1400-3500/360:u
+
+game    lunar-skirmish
+title   Lunar Skirmish v64, by eruiz00, 2025
+file    LunarSkirmish-SMS-v64.zip
+sha256  f0679dc66d0acc301501abad68471644d5c8156960e91e5d24a63aac214fe934
+url     https://www.smspower.org/uploads/Homebrew/LunarSkirmish-SMS-v64.zip
+frames  3600
+# New game, then fire and fly until the game is over, and again in a new game.
+# Pause at 1400, play again at 1500.
+keys    420:2,760:2
+keys    1000-3500/16:1
+keys    1000-1200:u,1300-1500:d,1600-1700:u,1800-2000:d,2100-2200:l,2300-2400:r
+keys    2500-2700:u,2800-3000:d
+keys    1400:p,1500:p
+
+game    stygian-quest
+title   Stygian Quest 1.9, by Naarshakta
+file    StygianQuest-SMS-1.9.zip
+sha256  3b6a0944af92a526d4386c09d9a3b92d4659760a919f14d3cf4e33c53a42a35e
+url     https://www.smspower.org/uploads/Homebrew/StygianQuest-SMS-1.9.zip
+frames  3600
+# New game, the story page by page, then a walk in the dungeon to a chest.
+keys    480:1
+keys    700-1950/50:2
+keys    2100-2400/30:r,2400-2700/30:d,2700-3000/30:l,3000-3300/30:u
+keys    3350:1,3450:1
+
+game    yokai-ninja
+title   Yōkai Ninja 1.04c, by ichigo and RushJet1, 2025
+file    YokaiNinja-SMS-1.04c.zip
+sha256  27ad11983b477064abba33b0690be7b1f95df3cce5f7321d0feae1e15dbdef76
+url     https://www.smspower.org/uploads/Homebrew/YokaiNinja-SMS-1.04c.zip
+frames  3600
+# Start, then run left and right, jump and throw, until the lives are gone.
+keys    420:2
+keys    950-1150:r,1200-1400:l,1450-1700:r,1750-1900:l,1950-2250:r,2300-2500:l
+keys    2550-2800:r,2850-3000:l,3050-3400:r
+keys    950-3500/45:1,970-3500/30:2

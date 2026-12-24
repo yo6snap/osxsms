@@ -1,0 +1,134 @@
+# SPDX-FileCopyrightText: 2026 Olivier Parra
+# SPDX-FileContributor: Claude (Anthropic)
+# SPDX-License-Identifier: MIT
+
+# The authors and the license of the files that do not say them: the code of
+# other authors, kept as it came, and the files that take no comments.
+# docs/adr/0004-licenses.md says why.
+#
+# Each file has its line here, so that "reuse lint" sees a new one.
+
+version = 1
+
+# The Z80, from MAME, through SMS Plus 0.9.4a: not a byte has changed.
+[[annotations]]
+path = [
+  "osxsms/emu/cpu/z80.c",
+  "osxsms/emu/cpu/z80.h",
+  "osxsms/emu/cpu/z80daa.h",
+]
+SPDX-FileCopyrightText = "1998-2000 Juergen Buchmueller"
+SPDX-License-Identifier = "LicenseRef-MAME"
+
+[[annotations]]
+path = [
+  "osxsms/emu/cpu/cpuintrf.h",
+  "osxsms/emu/cpu/osd_cpu.h",
+]
+SPDX-FileCopyrightText = "Nicola Salmoria and the MAME team"
+SPDX-License-Identifier = "LicenseRef-MAME"
+
+# The PSG, from MAME, through SMS Plus 0.9.4a, and changed on the way. It came
+# without a notice. MAME publishes it today under the BSD license:
+# https://github.com/mamedev/mame/blob/master/src/devices/sound/sn76496.cpp
+[[annotations]]
+path = [
+  "osxsms/emu/sound/sn76496.c",
+  "osxsms/emu/sound/sn76496.h",
+]
+SPDX-FileCopyrightText = [
+  "Nicola Salmoria",
+  "1998-2000 Charles MacDonald",
+  "2026 Olivier Parra",
+]
+SPDX-FileContributor = "Claude (Anthropic)"
+SPDX-License-Identifier = "BSD-3-Clause AND GPL-2.0-or-later"
+
+# The FM chip: emu2413 0.50, through SMS Plus 0.9.4a. It came without a
+# license. Its author publishes it today under the MIT license:
+# https://github.com/digital-sound-antiques/emu2413
+[[annotations]]
+path = [
+  "osxsms/emu/sound/emu2413.c",
+  "osxsms/emu/sound/emu2413.h",
+  "osxsms/emu/sound/2413tone.h",
+  "osxsms/emu/sound/vrc7tone.h",
+]
+SPDX-FileCopyrightText = "2001 Mitsutaka Okazaki"
+SPDX-License-Identifier = "MIT"
+
+# The project of Xcode, the windows and the settings of osxsms.
+[[annotations]]
+path = [
+  "osxsms.xcodeproj/project.pbxproj",
+  "osxsms.xcodeproj/project.xcworkspace/contents.xcworkspacedata",
+  "osxsms.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist",
+  "osxsms/en.lproj/MainMenu.xib",
+  "osxsms/en.lproj/MainWindow.xib",
+  "osxsms/osxsms-Info.plist",
+]
+SPDX-FileCopyrightText = "2013, 2026 Olivier Parra"
+SPDX-FileContributor = "Claude (Anthropic)"
+SPDX-License-Identifier = "MIT"
+
+# The credits that both programs show in their About window.
+[[annotations]]
+path = "osxsms/Credits.rtf"
+SPDX-FileCopyrightText = "2026 Olivier Parra"
+SPDX-FileContributor = "Claude (Anthropic)"
+SPDX-License-Identifier = "MIT"
+
+# The settings of the shelf, and its two boxes, drawn in Blender.
+[[annotations]]
+path = [
+  "Shelf/Info.plist",
+  "Shelf/Shelf.entitlements",
+  "Shelf/Assets/fat.obj",
+  "Shelf/Assets/slim.obj",
+  "Shelf/Assets/Assets.xcassets/Contents.json",
+  "Shelf/Assets/Assets.xcassets/AccentColor.colorset/Contents.json",
+  "Shelf/Assets/Assets.xcassets/AppIcon.appiconset/Contents.json",
+  "Shelf/Preview Content/Preview Assets.xcassets/Contents.json",
+]
+SPDX-FileCopyrightText = "2021 Olivier Parra"
+SPDX-License-Identifier = "MIT"
+
+# The pictures of the README. The room is a 3D scene. Its console, its pad and
+# its cartridge are based on "Sega Master System" by dark_igorek:
+# https://sketchfab.com/3d-models/sega-master-system-0ec998c9b9de4e7f956cab56bbca3c0f
+# Its television is based on "Sony Trinitron Profeel Pro" by mittelwerk:
+# https://sketchfab.com/3d-models/sony-trinitron-profeel-pro-c2571c6c61f141b69d5751988c53992d
+[[annotations]]
+path = "docs/pictures/room.jpg"
+SPDX-FileCopyrightText = ["2026 Olivier Parra", "2025 dark_igorek", "2022 mittelwerk"]
+SPDX-FileContributor = "Claude (Anthropic)"
+SPDX-License-Identifier = "MIT AND CC-BY-4.0"
+
+# The app draws the shelf.
+[[annotations]]
+path = "docs/pictures/shelf.png"
+SPDX-FileCopyrightText = "2026 Olivier Parra"
+SPDX-FileContributor = "Claude (Anthropic)"
+SPDX-License-Identifier = "MIT"
+
+# The programs of the bench, assembled from their sources, and the picture of
+# one of them.
+[[annotations]]
+path = [
+  "bench/copper/copper.ihx",
+  "bench/copper/copper.png",
+  "bench/sky/sky.ihx",
+]
+SPDX-FileCopyrightText = "2026 Olivier Parra"
+SPDX-FileContributor = "Claude (Anthropic)"
+SPDX-License-Identifier = "MIT"
+
+# The text of the demo, and its pictures.
+[[annotations]]
+path = [
+  "demo/message.txt",
+  "docs/pictures/copper.png",
+]
+SPDX-FileCopyrightText = "2026 Olivier Parra"
+SPDX-FileContributor = "Claude (Anthropic)"
+SPDX-License-Identifier = "MIT"

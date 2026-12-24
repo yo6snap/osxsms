@@ -1,0 +1,25 @@
+The files of osxsms/emu/cpu/ come from the MAME project, through SMS Plus
+0.9.4a, and they have not changed since. Here is what they and SMS Plus say
+about their license.
+
+z80.c, at its start:
+
+  Copyright (C) 1998,1999,2000 Juergen Buchmueller, all rights reserved.
+
+  - This source code is released as freeware for non-commercial purposes.
+  - You are free to use and redistribute this code in modified or
+    unmodified form, provided you list me in the credits.
+  - If you modify this source code, you must add a notice to each modified
+    source file that it has been changed.  If you're a nice person, you
+    will clearly mark each change too.  :)
+  - If you wish to use this for commercial purposes, please contact me at
+    pullmoll@t-online.de
+  - The author of this copywritten work reserves the right to change the
+    terms of its usage and license at any time, including retroactively
+  - This entire notice must remain in the source code.
+
+The other files have no notice. The README of SMS Plus says:
+
+  The Z80 CPU emulator and SEAL interface code are taken from the MAME project,
+  and terms of their use are covered under the MAME license.
+  (http://www.mame.net)

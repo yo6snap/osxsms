@@ -1,0 +1,9 @@
+//
+// Prefix header for all source files of the 'osxsms' target in the 'osxsms' project
+// SPDX-FileCopyrightText: 2013 Olivier Parra
+// SPDX-License-Identifier: MIT
+//
+
+#ifdef __OBJC__
+  #import <Cocoa/Cocoa.h>
+#endif
