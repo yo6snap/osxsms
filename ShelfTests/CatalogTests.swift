@@ -10,18 +10,24 @@ struct CatalogTests {
     try Catalog(Data(text.utf8), at: URL(filePath: "/Games/Mine.json"))
   }
 
-  @Test("A new catalog has no mistake, and the pages of its games are safe. Our demo has none")
+  @Test("A new catalog has no mistake, and the pages of its games are safe. Our demos have their own")
   func new() throws {
     let new = try catalog(NewCatalog.text)
-    #expect(new.games.count == 6 && new.mistakes == [])
-    #expect(new.games.dropLast().allSatisfy { $0.page?.absoluteString.hasPrefix("https://www.smspower.org/") == true })
-    #expect(new.games.last?.title == "Copper")
-    #expect(new.games.last?.page?.absoluteString == "https://github.com/yo6snap/osxsms/tree/main/demo")
+    #expect(new.games.count == 7 && new.mistakes == [])
+    #expect(new.games.dropLast(2).allSatisfy {
+      $0.page?.absoluteString.hasPrefix("https://www.smspower.org/") == true
+    })
+    #expect(new.games.suffix(2).map(\.title) == ["Copper", "Copper Xmas"])
+    #expect(new.games.suffix(2).map(\.page?.absoluteString) == [
+      "https://github.com/yo6snap/osxsms/tree/main/demo", "https://github.com/yo6snap/osxsms/tree/main/demo-xmas",
+    ])
+    #expect(new.games.filter { $0.box == .slim }.map(\.title) == ["Bara Burū", "Copper Xmas"])
   }
 
   @Test("A new catalog finds its games under the names that their authors give them", arguments: [
     "StygianQuest-SMS-1.9.zip", "LunarSkirmish-SMS-v64.zip", "YokaiNinja-SMS-1.04c.zip",
     "HeroesAgainstDemons-SMS-1.04b.zip", "BaraBurū-SMS-1.00.zip", "BaraBuru-SMS-1.00.zip", "copper.sms",
+    "copper-xmas.sms",
   ])
   func newFiles(name: String) throws {
     let files = try catalog(NewCatalog.text).games.map(\.file)

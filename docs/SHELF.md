@@ -24,8 +24,9 @@ game. Put the file that you download next to the catalog, as it is: there is no
 need to rename or unzip it. Click the box twice again, and osxsms plays the
 game.
 
-The sixth box is [Copper](../demo/README.md), a demo of our own. Its page says
-how to build it. Then put `copper.sms` next to the catalog too.
+The last two boxes are demos of our own, [Copper](../demo/README.md) and its
+Christmas version, [Copper Xmas](../demo-xmas/README.md). Their pages say how to
+build them. Then put `copper.sms` and `copper-xmas.sms` next to the catalog too.
 
 The next time, the shelf opens your catalog by itself. You can have several:
 File > Open Catalog… (⌘O) opens another one, and File > Open Recent has the last

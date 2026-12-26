@@ -14,7 +14,8 @@ Changelog](https://keepachangelog.com/en/1.1.0/), and the numbers follow
 
 ### Added
 
-- [Copper Xmas](demo-xmas/README.md) 1.0 is the Christmas version of Copper.
+- [Copper Xmas](demo-xmas/README.md) 1.0 is the Christmas version of Copper. A
+  new catalog puts it on the shelf, in the thin box of the card games.
 
 ## [0.1.0] - 2026-12-24
 

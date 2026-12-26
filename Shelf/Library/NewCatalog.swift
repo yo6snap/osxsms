@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: MIT
 
 /// What File > New Catalog… writes, where the player says: a few games that their authors give away, with
-/// their pages, and our demo. The player brings the files. It shows the format by example.
+/// their pages, and our two demos. The player brings the files. It shows the format by example.
 enum NewCatalog {
   static let text = """
     // The games of this shelf, from left to right. Only "file" is required.
@@ -13,8 +13,9 @@ enum NewCatalog {
     // characters, such as a version: the last file by name is the game.
     //
     // The authors of the first five games give them away. A second click on a
-    // box whose game is not here offers its page. The last one is a demo of our
-    // own: the folder "demo" of osxsms builds copper.sms.
+    // box whose game is not here offers its page. The last two are demos of our
+    // own: the folders "demo" and "demo-xmas" of osxsms build copper.sms and
+    // copper-xmas.sms.
     {
       // files: "~/Games",             // the folder of the games
       // covers: "~/Pictures/Boxes",   // the folder of the scans of the boxes
@@ -63,6 +64,14 @@ enum NewCatalog {
           author: "Claude and yo6",
           year: 2026,
           page: "https://github.com/yo6snap/osxsms/tree/main/demo",
+        },
+        {
+          file: "copper-xmas.sms",
+          title: "Copper Xmas",
+          author: "Santa Claude and yo6",
+          year: 2026,
+          box: "slim",
+          page: "https://github.com/yo6snap/osxsms/tree/main/demo-xmas",
         },
       ],
     }

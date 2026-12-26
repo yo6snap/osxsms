@@ -329,8 +329,9 @@ hand, as [A shelf of your own](SHELF.md) explains:
   how many more there are, and buttons for what the player can do about it.
 - The first time, the shelf is empty, and its line has two buttons: one opens a
   catalog, the other asks where to put a new one. A new catalog names five
-  homebrew games that their authors give away, with their pages. The player
-  brings the files. Its settings apart, the app makes no other file.
+  homebrew games that their authors give away, and our two demos, with their
+  pages. The player brings the files. Its settings apart, the app makes no other
+  file.
 - The next time, the shelf opens the last catalog again. The File menu keeps the
   last ten.
 - The shelf reads the catalog when it starts, and again each time it comes to

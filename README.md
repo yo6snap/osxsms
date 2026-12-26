@@ -53,7 +53,7 @@ Anthropic, and me. Sceners aside, when a page says "we", it means both of us.
 
 ## For now, a shelf
 
-![The shelf of osxsms, on a black background: six white boxes side by side,
+![The shelf of osxsms, on a black background: seven white boxes side by side,
 then one of them in front of the others, with its title, its author and its
 year.](docs/pictures/shelf.png)
 
@@ -79,8 +79,8 @@ open "build/Release/osxsms Shelf.app"
 ```
 
 The first time, the shelf is empty. File > New Catalog… puts five free homebrew
-games on it, and our demo. Click a box twice: the shelf offers the page where
-its author gives the game.
+games on it, and our two demos. Click a box twice: the shelf offers the page
+where its author gives the game.
 
 osxsms itself is inside the app of the shelf. It also works alone, and Settings…
 can put RetroArch in its place.

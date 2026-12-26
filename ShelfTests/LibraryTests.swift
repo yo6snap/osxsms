@@ -68,6 +68,7 @@ final class LibraryTests {
     #expect(library.file == catalog && library.isThere && library.message == nil)
     #expect(library.games.map(\.title) == [
       "Stygian Quest", "Lunar Skirmish", "Yōkai Ninja", "Heroes Against Demons", "Bara Burū", "Copper",
+      "Copper Xmas",
     ])
   }
 
