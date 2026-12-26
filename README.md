@@ -7,12 +7,14 @@ SPDX-License-Identifier: MIT
 # osxsms
 
 ![A black stage. On a desk of black lacquer, a Sega Master System with a
-cartridge in its slot, its pad, and a row of game boxes. The last box, a thin
-one, shows its cover, "Copper Xmas". A small card leans on it, with a red and
-white ball that wears a Santa hat. Behind them, a CRT television shows the same
-ball without a hat, and its shadow on a violet checkerboard, in front of five
-bars of bright colors and a few stars. The desk reflects this picture like a
-mirror, and a small green light shines on the console.](docs/pictures/room.jpg)
+cartridge in its slot, its pad, and a row of game boxes: the last spine says
+"Copper" across bars of bright colors. Next to it, a thin box shows its cover,
+"Copper Xmas" under the snow, with a red and white ball that wears a Santa hat.
+A small card leans on it, with the same ball. Behind them, a CRT television
+shows the ball without its hat, and its shadow on a violet checkerboard, in
+front of five bars of bright colors and a few stars. The desk reflects this
+picture like a mirror, and a small green light shines on the
+console.](docs/pictures/room.jpg)
 
 osxsms is a Sega Master System emulator for macOS, with a 3D interface. It aims
 to bring back the whole moment, not only the picture: a dark bedroom in the late
@@ -28,8 +30,10 @@ tracer of Blender. Only two things light it: the picture of the television, and
 the green light of the console. What the television shows is real: a picture of
 [Copper](demo/README.md), our own demo for the Master System, seen through one
 of my CRT shaders. The card is its Christmas version,
-[Copper Xmas](demo-xmas/README.md). The console, the card and the television are
-based on models by dark_igorek and mittelwerk ([credits](#credits)).
+[Copper Xmas](demo-xmas/README.md). Both have a box that you can
+[print](https://github.com/yo6snap/osxsms/releases). The console, the card and
+the television are based on models by dark_igorek and mittelwerk
+([credits](#credits)).
 
 ## Who
 
@@ -55,18 +59,19 @@ Anthropic, and me. Sceners aside, when a page says "we", it means both of us.
 
 ## For now, a shelf
 
-![The shelf of osxsms, on a black background: seven white boxes side by side,
-then one of them in front of the others, with its title, its author and its
-year.](docs/pictures/shelf.png)
+![The shelf of osxsms, on a black background: five white boxes with their title
+on the spine, then the colorful ones of Copper and Copper Xmas, side by side. In
+a second view, the box of Copper Xmas is in front of the
+others.](docs/pictures/shelf.png)
 
 This picture is real: two views, as the app draws them. Drag to turn around your
 games, and pinch to come closer. A click brings a box forward, a second click
 starts the game, and Escape takes you back to the shelf, while the game waits
 for you.
 
-You bring the games, and the scans of their boxes if you have some. The app
-draws the covers that are missing, like these ones. [A page](docs/SHELF.md)
-explains how to make a shelf of your own.
+You bring the games, and the scans of their boxes if you have some, like the
+last two here. The app draws the covers that are missing, like the first five.
+[A page](docs/SHELF.md) explains how to make a shelf of your own.
 
 ## Build and play
 
