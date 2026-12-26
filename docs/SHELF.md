@@ -162,6 +162,16 @@ says where they are.
 Without a picture, the shelf draws a cover: the title, the author and the year,
 on white paper with a gray grid.
 
+The covers that their authors let us show are in a
+[list](../tools/covers.txt): those of our two demos, for now. From the folder of
+the sources of osxsms, one command brings them to a folder of yours:
+
+```sh
+python3 tools/fetch.py --covers ~/Pictures/Boxes
+```
+
+The shelf itself does not download them ([why](adr/0015-covers.md)).
+
 ## Around the shelf
 
 - Drag to turn around the boxes. Pinch, or turn the mouse wheel, to come closer.

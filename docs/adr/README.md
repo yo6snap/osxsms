@@ -26,7 +26,8 @@ mind, a new record replaces it, and the old one says so.
 | [0008](0008-shelf-and-3d-engine.md) | The shelf does not know the 3D engine | Accepted |
 | [0009](0009-input-from-appkit.md) | Mouse, trackpad and keys come from AppKit | Accepted |
 | [0010](0010-games-folder.md) | Games stay in the player's folder | Replaced by [0013](0013-catalog.md) |
-| [0011](0011-neutral-covers.md) | The app draws neutral covers | Accepted |
+| [0011](0011-neutral-covers.md) | The app draws neutral covers | Accepted, completed by [0015](0015-covers.md) |
 | [0012](0012-proof.md) | Reference pictures and sounds are the proof | Accepted |
 | [0013](0013-catalog.md) | A shelf is a catalog that the player opens | Accepted |
 | [0014](0014-emulator-setting.md) | One setting chooses the emulator | Accepted |
+| [0015](0015-covers.md) | Covers come from their authors | Accepted |

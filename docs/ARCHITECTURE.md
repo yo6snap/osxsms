@@ -58,7 +58,8 @@ demo/                   Copper, a demo for the console, built apart with make
 demo-xmas/              its Christmas version, built the same way
 docs/                   this file, the roadmap, the backlog, the decisions, the
                         facts about the video chip, and the pictures
-tools/                  scripts: fetch test programs, make the boxes, measure
+tools/                  scripts: fetch test programs and covers, make the boxes,
+                        measure
 LICENSES/               the text of each license
 REUSE.toml              the license of the files that cannot say it themselves
 ```

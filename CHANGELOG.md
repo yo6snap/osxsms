@@ -21,6 +21,8 @@ Changelog](https://keepachangelog.com/en/1.1.0/), and the numbers follow
   offers their pages.
 - A cover can be a PDF. The shelf draws it as sharp as its other covers, without
   the crop marks of the printer.
+- A [script](docs/SHELF.md#a-cover-of-your-own) fetches the covers that their
+  authors let us show, starting with those of our two demos.
 
 ## [0.1.0] - 2026-12-24
 

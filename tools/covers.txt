@@ -1,0 +1,24 @@
+# SPDX-FileCopyrightText: 2026 Olivier Parra
+# SPDX-FileContributor: Claude (Anthropic)
+# SPDX-License-Identifier: MIT
+#
+# The covers that their authors let us show, one block each. They are not in the
+# repository: python3 tools/fetch.py --covers DIR takes them from the place where
+# their authors publish them, and checks their SHA-256.
+#
+# "terms" is what lets us show a cover: its license, or the agreement of its
+# author, with its date.
+
+cover   copper
+title   Copper 1.0, by Claude and yo6, 2026
+terms   MIT
+file    copper-box.png
+sha256  2984276aa180a6c300d631b94758a90f584dab1b6b8c84e050ca2036056dc7ca
+url     https://github.com/yo6snap/osxsms/releases/download/copper-v1.0/copper-box.png
+
+cover   copper-xmas
+title   Copper Xmas 1.0, by Santa Claude and yo6, 2026
+terms   MIT
+file    copper-xmas-box.png
+sha256  f930abe57e82ddf4fb009b841c8e96ee493de1d062ffa17e8a5aad82f5a2c47e
+url     https://github.com/yo6snap/osxsms/releases/download/copper-xmas-v1.0/copper-xmas-box.png
