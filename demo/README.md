@@ -23,8 +23,7 @@ srcset="../docs/pictures/copper-still.webp">
 <img width="384" src="../docs/pictures/copper-loop.webp"
 alt="Copper, moving: a red and white checkered ball bounces over a violet
 checkerboard, in front of seven bars of bright colors, then big letters say CO,
-COCO, COPPER. A click opens the film on YouTube.">
-</picture></a>
+COCO, COPPER. A click opens the film on YouTube."></picture></a>
 </p>
 
 [Watch it](https://youtu.be/kgMfN2AL0CU) on YouTube, or
