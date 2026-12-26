@@ -13,9 +13,11 @@ xcuserdata/
 build/
 DerivedData/
 .build/
+__pycache__/
 
-# What demo/configure finds
+# What the configure of each demo finds
 demo/config.mk
+demo-xmas/config.mk
 
 # Games never enter this repository
 *.sms

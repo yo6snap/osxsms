@@ -227,6 +227,7 @@ lists every place where the core departs from the console.
 - [The bench](bench/README.md): how pictures and sounds are checked, bit for
   bit.
 - [Copper](demo/README.md): a demo for the Master System, to build and to play.
+- [Copper Xmas](demo-xmas/README.md): the same ball at Christmas, under the snow.
 
 ## Credits
 

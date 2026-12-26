@@ -123,11 +123,13 @@ SPDX-FileCopyrightText = "2026 Olivier Parra"
 SPDX-FileContributor = "Claude (Anthropic)"
 SPDX-License-Identifier = "MIT"
 
-# The text of the demo, and its pictures.
+# The texts of the demos, and their pictures.
 [[annotations]]
 path = [
   "demo/message.txt",
+  "demo-xmas/message.txt",
   "docs/pictures/copper.png",
+  "docs/pictures/copper-xmas.png",
 ]
 SPDX-FileCopyrightText = "2026 Olivier Parra"
 SPDX-FileContributor = "Claude (Anthropic)"

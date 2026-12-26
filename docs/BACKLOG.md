@@ -563,14 +563,15 @@ made of whole lines: the picture is not interlaced, and there is no half line.
   macOS and every message included, the tests read the messages in both
   languages, and a new language only needs its column in the string catalog.
 
-## The demo
+## The demos
 
 ### Copper on a console
 
 `study`, size S
 
-- **Problem.** [Copper](../demo/README.md) counts every cycle of the Z80, and
-  has only run in emulators. At 50 pictures per second, its music is 17% slower,
+- **Problem.** [Copper](../demo/README.md) and
+  [Copper Xmas](../demo-xmas/README.md) count every cycle of the Z80, and have
+  only run in emulators. At 50 pictures per second, their music is 17% slower,
   and parts of the borders get a wrong color while a voice speaks.
 - **Known.** A program can tell the region of its console: the Z80 measures the
   time between two pictures. The song and the voices are in the tree as the data
@@ -580,7 +581,7 @@ made of whole lines: the picture is not interlaced, and there is no half line.
 - **To find out.** Whether the sky, the borders and the voices come out of a
   console as they do from the emulators. How the music keeps its speed at 50
   pictures per second.
-- **Done when** the demo runs on an American console and on a European one, at
+- **Done when** both demos run on an American console and on a European one, at
   the right speed, and the tree has what it takes to change the song and the
   words.
 
@@ -683,8 +684,6 @@ made of whole lines: the picture is not interlaced, and there is no half line.
 - **The FM sound.** The Japanese console has a second sound chip, the YM2413,
   and [add-ons](https://www.smspower.org/Development/AudioControlPort) bring it
   to the others. Its emulation is in the tree, unplugged.
-- **Copper Santa.** [Our demo](../demo/README.md) at Christmas: the ball wears a
-  red hat, and the stars slowly turn into snow.
 - **A game as sheet music.** The notes of the sound chip, sent as MIDI to an app
   such as Logic Pro or GarageBand. An experiment of 2015 did it, and
   [can come back](ARCHITECTURE.md#the-core).

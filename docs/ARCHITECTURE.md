@@ -55,6 +55,7 @@ bench/                  the bench, a command line around the same core
 Tests/                  loading, region, picture size, sound chip, zip reader,
                         and the programs of our own
 demo/                   Copper, a demo for the console, built apart with make
+demo-xmas/              its Christmas version, built the same way
 docs/                   this file, the roadmap, the backlog, the decisions, the
                         facts about the video chip, and the pictures
 tools/                  scripts: fetch test programs, make the boxes, measure

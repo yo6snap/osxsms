@@ -10,6 +10,12 @@ What changes from one version to the next. The format follows [Keep a
 Changelog](https://keepachangelog.com/en/1.1.0/), and the numbers follow
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Added
+
+- [Copper Xmas](demo-xmas/README.md) 1.0 is the Christmas version of Copper.
+
 ## [0.1.0] - 2026-12-24
 
 The first version. It brings together two programs that lived apart: an emulator
@@ -29,4 +35,5 @@ and a 3D shelf.
 
 The [roadmap](docs/ROADMAP.md#the-first-version-v010) lists the known limits.
 
+[Unreleased]: https://github.com/yo6snap/osxsms/compare/v0.1.0...main
 [0.1.0]: https://github.com/yo6snap/osxsms/releases/tag/v0.1.0
