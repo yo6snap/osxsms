@@ -16,6 +16,17 @@ A demo for the Master System. A ball bounces in time with the music, in front of
 copper bars, while the sky goes from one night to the next. It lasts 110
 seconds, then starts again. All of it fits in 32 KB. This is version 1.0.
 
+<p align="center">
+<a href="https://youtu.be/kgMfN2AL0CU"><picture>
+<source media="(prefers-reduced-motion: reduce)"
+srcset="../docs/pictures/copper-still.webp">
+<img width="384" src="../docs/pictures/copper-loop.webp"
+alt="Copper, moving: a red and white checkered ball bounces over a violet
+checkerboard, in front of seven bars of bright colors, then big letters say CO,
+COCO, COPPER. A click opens the film on YouTube.">
+</picture></a>
+</p>
+
 [Watch it](https://youtu.be/kgMfN2AL0CU) on YouTube, or
 [download it](https://github.com/yo6snap/osxsms/releases/tag/copper-v1.0): the
 ROM, a manual, and a box, to print or to put on [the

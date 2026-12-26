@@ -130,6 +130,10 @@ path = [
   "demo-xmas/message.txt",
   "docs/pictures/copper.png",
   "docs/pictures/copper-xmas.png",
+  "docs/pictures/copper-loop.webp",
+  "docs/pictures/copper-still.webp",
+  "docs/pictures/copper-xmas-loop.webp",
+  "docs/pictures/copper-xmas-still.webp",
 ]
 SPDX-FileCopyrightText = "2026 Olivier Parra"
 SPDX-FileContributor = "Claude (Anthropic)"

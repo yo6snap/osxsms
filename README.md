@@ -30,12 +30,31 @@ tracer of Blender. Only two things light it: the picture of the television, and
 the green light of the console. What the television shows is real: a picture of
 [Copper](demo/README.md), our own demo for the Master System, seen through one
 of my CRT shaders. The card is its Christmas version,
-[Copper Xmas](demo-xmas/README.md). You can watch both on YouTube
-([Copper](https://youtu.be/kgMfN2AL0CU),
-[Copper Xmas](https://youtu.be/NU_2MICz2pE)), and print their
+[Copper Xmas](demo-xmas/README.md). You can print their
 [boxes](https://github.com/yo6snap/osxsms/releases). The console, the card and
 the television are based on models by dark_igorek and mittelwerk
 ([credits](#credits)).
+
+Here are both demos. Click on one to watch it on YouTube, with its music:
+
+<p align="center">
+<a href="https://youtu.be/kgMfN2AL0CU"><picture>
+<source media="(prefers-reduced-motion: reduce)"
+srcset="docs/pictures/copper-still.webp">
+<img width="384" src="docs/pictures/copper-loop.webp"
+alt="Copper, moving: a red and white checkered ball bounces over a violet
+checkerboard, in front of seven bars of bright colors, then big letters say CO,
+COCO, COPPER. A click opens the film on YouTube.">
+</picture></a>
+<a href="https://youtu.be/NU_2MICz2pE"><picture>
+<source media="(prefers-reduced-motion: reduce)"
+srcset="docs/pictures/copper-xmas-still.webp">
+<img width="384" src="docs/pictures/copper-xmas-loop.webp"
+alt="Copper Xmas, moving: it snows, and the ball wears a red hat with a white
+pompom. It bounces over a white checkerboard, in front of red and white bars,
+then big letters say IT'S CHRISTMAS DAY. A click opens the film on YouTube.">
+</picture></a>
+</p>
 
 ## Who
 

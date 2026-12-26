@@ -22,6 +22,17 @@ All of it fits in 32 KB, as much as a card of the console can hold. So
 [on the shelf](../docs/SHELF.md#your-first-catalog), its box is a thin one, like
 those of the card games.
 
+<p align="center">
+<a href="https://youtu.be/NU_2MICz2pE"><picture>
+<source media="(prefers-reduced-motion: reduce)"
+srcset="../docs/pictures/copper-xmas-still.webp">
+<img width="384" src="../docs/pictures/copper-xmas-loop.webp"
+alt="Copper Xmas, moving: it snows, and the ball wears a red hat with a white
+pompom. It bounces over a white checkerboard, in front of red and white bars,
+then big letters say IT'S CHRISTMAS DAY. A click opens the film on YouTube.">
+</picture></a>
+</p>
+
 [Watch it](https://youtu.be/NU_2MICz2pE) on YouTube, or
 [download it](https://github.com/yo6snap/osxsms/releases/tag/copper-xmas-v1.0):
 the ROM, a manual, and this box, to print or to put on the shelf.
