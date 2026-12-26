@@ -30,8 +30,10 @@ tracer of Blender. Only two things light it: the picture of the television, and
 the green light of the console. What the television shows is real: a picture of
 [Copper](demo/README.md), our own demo for the Master System, seen through one
 of my CRT shaders. The card is its Christmas version,
-[Copper Xmas](demo-xmas/README.md). Both have a box that you can
-[print](https://github.com/yo6snap/osxsms/releases). The console, the card and
+[Copper Xmas](demo-xmas/README.md). You can watch both on YouTube
+([Copper](https://youtu.be/kgMfN2AL0CU),
+[Copper Xmas](https://youtu.be/NU_2MICz2pE)), and print their
+[boxes](https://github.com/yo6snap/osxsms/releases). The console, the card and
 the television are based on models by dark_igorek and mittelwerk
 ([credits](#credits)).
 
