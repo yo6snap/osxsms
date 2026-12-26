@@ -219,8 +219,8 @@ much of each age is left, in lines of code.
 | Video chip, drawing | 256 | 21% | 74% | 5% | By Charles MacDonald, then mostly rewritten in 2008: a game can change its colors on every line. |
 | Rest of the console | 444 | 70% | 10% | 21% | By Charles MacDonald. It now counts time like the American console, and the code of the Game Gear is gone. |
 | Mac side of the emulator | 1,340 | 1% | 58% | 41% | The window, the keys, the picture, the sound and the files. Its save states began with Gregory Montoir. |
-| Shelf | 1,041 | | 1% | 99% | The prototype left its boxes, its light and its black background, and almost none of its code. |
-| Bench, tests and tools | 3,059 | | 2% | 98% | They check that a change of planks does not sink the ship. |
+| Shelf | 1,059 | | 1% | 99% | The prototype left its boxes, its light and its black background, and almost none of its code. |
+| Bench, tests and tools | 3,125 | | 2% | 98% | They check that a change of planks does not sink the ship. |
 
 2003 is SMS Plus and SMS+SDL, with the code of other authors that they carry.
 2008–2021 is my code, and 2026 is Claude and me. Comments do not count, nor does
