@@ -7,11 +7,12 @@ SPDX-License-Identifier: MIT
 # osxsms
 
 ![A black stage. On a desk of black lacquer, a Sega Master System with a
-cartridge in its slot, its pad, and a row of game boxes. Behind them, a CRT
-television shows a red and white checkered ball and its shadow on a violet
-checkerboard, in front of five bars of bright colors and a few stars. The desk
-reflects this picture like a mirror, and a small green light shines on the
-console.](docs/pictures/room.jpg)
+cartridge in its slot, its pad, and a row of game boxes. The last box, a thin
+one, shows its cover, "Copper Xmas". A small card leans on it, with a red and
+white ball that wears a Santa hat. Behind them, a CRT television shows the same
+ball without a hat, and its shadow on a violet checkerboard, in front of five
+bars of bright colors and a few stars. The desk reflects this picture like a
+mirror, and a small green light shines on the console.](docs/pictures/room.jpg)
 
 osxsms is a Sega Master System emulator for macOS, with a 3D interface. It aims
 to bring back the whole moment, not only the picture: a dark bedroom in the late
@@ -26,8 +27,9 @@ This desk is not a screenshot, but a 3D scene, rendered with Cycles, the path
 tracer of Blender. Only two things light it: the picture of the television, and
 the green light of the console. What the television shows is real: a picture of
 [Copper](demo/README.md), our own demo for the Master System, seen through one
-of my CRT shaders. The console and the television are based on models by
-dark_igorek and mittelwerk ([credits](#credits)).
+of my CRT shaders. The card is its Christmas version,
+[Copper Xmas](demo-xmas/README.md). The console, the card and the television are
+based on models by dark_igorek and mittelwerk ([credits](#credits)).
 
 ## Who
 
@@ -243,9 +245,10 @@ lists every place where the core departs from the console.
   and **mittelwerk** ["Sony Trinitron Profeel
   Pro"](https://sketchfab.com/3d-models/sony-trinitron-profeel-pro-c2571c6c61f141b69d5751988c53992d),
   the 3D models behind the first picture, both under [CC BY
-  4.0](https://creativecommons.org/licenses/by/4.0/). We changed the label of
-  the cartridge and the wire of the pad, switched the console on, erased the
-  names on the television, and put our picture on its screen.
+  4.0](https://creativecommons.org/licenses/by/4.0/). We changed the labels of
+  the cartridge and of the card, and the wire of the pad. We switched the
+  console on, erased the names on the television, and put our picture on its
+  screen.
 
 Thank you to Frank D. Cringle for ZEXDOC and ZEXALL, to FluBBa for SMS VDP Test,
 to emu-russia for the circuit of the video chip, to the authors of the homebrew

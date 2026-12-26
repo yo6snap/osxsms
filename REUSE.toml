@@ -93,8 +93,8 @@ path = [
 SPDX-FileCopyrightText = "2021 Olivier Parra"
 SPDX-License-Identifier = "MIT"
 
-# The pictures of the README. The room is a 3D scene. Its console, its pad and
-# its cartridge are based on "Sega Master System" by dark_igorek:
+# The pictures of the README. The room is a 3D scene. Its console, its pad, its
+# cartridge and its card are based on "Sega Master System" by dark_igorek:
 # https://sketchfab.com/3d-models/sega-master-system-0ec998c9b9de4e7f956cab56bbca3c0f
 # Its television is based on "Sony Trinitron Profeel Pro" by mittelwerk:
 # https://sketchfab.com/3d-models/sony-trinitron-profeel-pro-c2571c6c61f141b69d5751988c53992d
