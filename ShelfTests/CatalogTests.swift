@@ -19,7 +19,8 @@ struct CatalogTests {
     })
     #expect(new.games.suffix(2).map(\.title) == ["Copper", "Copper Xmas"])
     #expect(new.games.suffix(2).map(\.page?.absoluteString) == [
-      "https://github.com/yo6snap/osxsms/tree/main/demo", "https://github.com/yo6snap/osxsms/tree/main/demo-xmas",
+      "https://github.com/yo6snap/osxsms/releases/tag/copper-v1.0",
+      "https://github.com/yo6snap/osxsms/releases/tag/copper-xmas-v1.0",
     ])
     #expect(new.games.filter { $0.box == .slim }.map(\.title) == ["Bara Burū", "Copper Xmas"])
   }

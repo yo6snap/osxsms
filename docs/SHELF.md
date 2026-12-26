@@ -25,8 +25,10 @@ need to rename or unzip it. Click the box twice again, and osxsms plays the
 game.
 
 The last two boxes are demos of our own, [Copper](../demo/README.md) and its
-Christmas version, [Copper Xmas](../demo-xmas/README.md). Their pages say how to
-build them. Then put `copper.sms` and `copper-xmas.sms` next to the catalog too.
+Christmas version, [Copper Xmas](../demo-xmas/README.md). The page that the
+shelf offers has the ROM, and the picture of its box, such as `copper-box.png`.
+Put both next to the catalog. Then remove the `//` before the line `cover` of
+the demo, in the catalog, and its real box is on the shelf.
 
 The next time, the shelf opens your catalog by itself. You can have several:
 File > Open Catalog… (⌘O) opens another one, and File > Open Recent has the last

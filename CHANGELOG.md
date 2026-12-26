@@ -16,6 +16,9 @@ Changelog](https://keepachangelog.com/en/1.1.0/), and the numbers follow
 
 - [Copper Xmas](demo-xmas/README.md) 1.0 is the Christmas version of Copper. A
   new catalog puts it on the shelf, in the thin box of the card games.
+- The two demos can be [downloaded](https://github.com/yo6snap/osxsms/releases),
+  each with a manual and a box, to print or to put on the shelf. The shelf
+  offers their pages.
 
 ## [0.1.0] - 2026-12-24
 

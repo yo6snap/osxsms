@@ -22,6 +22,9 @@ All of it fits in 32 KB, as much as a card of the console can hold. So
 [on the shelf](../docs/SHELF.md#your-first-catalog), its box is a thin one, like
 those of the card games.
 
+[Download it](https://github.com/yo6snap/osxsms/releases/tag/copper-xmas-v1.0):
+the ROM, a manual, and this box, to print or to put on the shelf.
+
 ## Build it
 
 ```sh

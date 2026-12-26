@@ -145,7 +145,9 @@ is a bedroom in the dark, and the reflection of a television on a desk.
 - **No piracy, out of respect for the creators.** osxsms comes with no game, not
   even a homebrew one, no BIOS and no box art. It sells none, downloads none,
   and does not say where to find a commercial one. It does not support piracy in
-  any form. You bring your own games, and you answer for what you play.
+  any form. You bring your own games, and you answer for what you play. The only
+  ROMs to [download](https://github.com/yo6snap/osxsms/releases) here are those
+  of our two demos, with their boxes and their manuals.
 
 I call osxsms mine the way a maintainer does. It brings together my own code,
 code by other authors, and code written with Claude. The first lines of each
@@ -228,8 +230,10 @@ lists every place where the core departs from the console.
 - [The video chip](docs/VDP.md): what we know of the 315-5124, with the sources.
 - [The bench](bench/README.md): how pictures and sounds are checked, bit for
   bit.
-- [Copper](demo/README.md): a demo for the Master System, to build and to play.
-- [Copper Xmas](demo-xmas/README.md): the same ball at Christmas, under the snow.
+- [Copper](demo/README.md): a demo for the Master System, to download or to
+  build.
+- [Copper Xmas](demo-xmas/README.md): the same ball at Christmas, under the
+  snow.
 
 ## Credits
 

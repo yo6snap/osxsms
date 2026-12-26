@@ -16,6 +16,10 @@ A demo for the Master System. A ball bounces in time with the music, in front of
 copper bars, while the sky goes from one night to the next. It lasts 110
 seconds, then starts again. All of it fits in 32 KB. This is version 1.0.
 
+[Download it](https://github.com/yo6snap/osxsms/releases/tag/copper-v1.0): the
+ROM, a manual, and a box, to print or to put on [the
+shelf](../docs/SHELF.md#your-first-catalog).
+
 ## Build it
 
 ```sh

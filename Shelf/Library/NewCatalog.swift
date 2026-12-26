@@ -14,8 +14,8 @@ enum NewCatalog {
     //
     // The authors of the first five games give them away. A second click on a
     // box whose game is not here offers its page. The last two are demos of our
-    // own: the folders "demo" and "demo-xmas" of osxsms build copper.sms and
-    // copper-xmas.sms.
+    // own, and their pages have their boxes too: put the pictures next to this
+    // catalog, and remove the // before "cover".
     {
       // files: "~/Games",             // the folder of the games
       // covers: "~/Pictures/Boxes",   // the folder of the scans of the boxes
@@ -63,7 +63,8 @@ enum NewCatalog {
           title: "Copper",
           author: "Claude and yo6",
           year: 2026,
-          page: "https://github.com/yo6snap/osxsms/tree/main/demo",
+          // cover: "copper-box.png",
+          page: "https://github.com/yo6snap/osxsms/releases/tag/copper-v1.0",
         },
         {
           file: "copper-xmas.sms",
@@ -71,7 +72,8 @@ enum NewCatalog {
           author: "Santa Claude and yo6",
           year: 2026,
           box: "slim",
-          page: "https://github.com/yo6snap/osxsms/tree/main/demo-xmas",
+          // cover: "copper-xmas-box.png",
+          page: "https://github.com/yo6snap/osxsms/releases/tag/copper-xmas-v1.0",
         },
       ],
     }
