@@ -3,6 +3,8 @@
 // SPDX-License-Identifier: MIT
 
 import AppKit
+import PDFKit
+import UniformTypeIdentifiers
 
 /// The paper insert of a box, laid flat: back, spine, front, with the dark margin of the plastic around it.
 /// It is the picture of the player, or a neutral one that the app draws (ADR 0011).
@@ -54,14 +56,16 @@ struct Cover: Hashable {
 
   /// The margin is 0.75 % of the width of the paper on each side, about 2 mm. A small picture stays small.
   private func framed(_ picture: URL) -> CGImage? {
-    let widest = Double(height) * (2 * Box.width + box.thickness) / Box.height / 1.015
+    let widest = Int(Double(height) * (2 * Box.width + box.thickness) / Box.height / 1.015)
     let options: [CFString: Any] = [
       kCGImageSourceCreateThumbnailFromImageAlways: true,
       kCGImageSourceCreateThumbnailWithTransform: true,
-      kCGImageSourceThumbnailMaxPixelSize: Int(widest),
+      kCGImageSourceThumbnailMaxPixelSize: widest,
     ]
     guard let source = CGImageSourceCreateWithURL(picture as CFURL, nil),
-          let paper = CGImageSourceCreateThumbnailAtIndex(source, 0, options as CFDictionary) else {
+          let paper = CGImageSourceGetType(source) as String? == UTType.pdf.identifier
+            ? Self.page(of: picture, widest: widest)
+            : CGImageSourceCreateThumbnailAtIndex(source, 0, options as CFDictionary) else {
       return nil
     }
     let margin = paper.width * 15 / 1000
@@ -70,6 +74,16 @@ struct Cover: Hashable {
     let place = CGPoint(x: margin / 2, y: (margin + 1) / 2)
     context.draw(paper, in: CGRect(origin: place, size: CGSize(width: paper.width, height: paper.height)))
     return context.makeImage()
+  }
+
+  /// The first page of a PDF: it has a size on paper, and none in pixels. When its file says where the
+  /// printer cuts, what is outside stays out.
+  private static func page(of file: URL, widest: Int) -> CGImage? {
+    guard let document = PDFDocument(url: file), let page = document.page(at: 0) else { return nil }
+    return withExtendedLifetime(document) {
+      page.thumbnail(of: CGSize(width: widest, height: widest), for: .trimBox)
+        .cgImage(forProposedRect: nil, context: nil, hints: nil)
+    }
   }
 
   /// A dark rectangle, to draw on.

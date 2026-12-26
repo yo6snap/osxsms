@@ -19,6 +19,8 @@ Changelog](https://keepachangelog.com/en/1.1.0/), and the numbers follow
 - The two demos can be [downloaded](https://github.com/yo6snap/osxsms/releases),
   each with a manual and a box, to print or to put on the shelf. The shelf
   offers their pages.
+- A cover can be a PDF. The shelf draws it as sharp as its other covers, without
+  the crop marks of the printer.
 
 ## [0.1.0] - 2026-12-24
 

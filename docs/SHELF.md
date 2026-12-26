@@ -152,10 +152,12 @@ than on its own. The European console waits in the
 ## A cover of your own
 
 The cover is the paper insert of the box, laid flat as one picture: the back,
-the spine, then the front, from left to right. A PNG or a JPEG will do. The
-shelf adds the dark margin of the plastic around it, and stretches the picture
-over the box: crop it about 1.6 times as wide as high for a fat box, and 1.5 for
-a slim one. A picture 2,048 pixels high is as sharp as the shelf gets.
+the spine, then the front, from left to right. A PNG, a JPEG or a PDF will do.
+The shelf adds the dark margin of the plastic around it, and stretches the
+picture over the box: crop it about 1.6 times as wide as high for a fat box, and
+1.5 for a slim one. A picture 2,048 pixels high is as sharp as the shelf gets. A
+PDF gets that size by itself, and loses the crop marks of the printer when it
+says where they are.
 
 Without a picture, the shelf draws a cover: the title, the author and the year,
 on white paper with a gray grid.

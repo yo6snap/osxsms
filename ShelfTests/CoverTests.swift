@@ -34,6 +34,21 @@ final class CoverTests {
     CGImageDestinationFinalize(target)
   }
 
+  /// A sheet for the printer: a cover of one color, and another color around it, where the paper is cut.
+  private func writeSheet(_ name: String) {
+    var sheet = CGRect(x: 0, y: 0, width: 842, height: 595)
+    var cover = CGRect(x: 41, y: 56, width: 760, height: 482)
+    let context = CGContext(folder.appending(path: name) as CFURL, mediaBox: &sheet, nil)!
+    let trim = Data(bytes: &cover, count: MemoryLayout<CGRect>.size)
+    context.beginPDFPage([kCGPDFContextTrimBox: trim] as CFDictionary)
+    context.setFillColor(CGColor(srgbRed: 0, green: 0, blue: 1, alpha: 1))
+    context.fill(sheet)
+    context.setFillColor(CGColor(srgbRed: 200 / 255, green: 100 / 255, blue: 50 / 255, alpha: 1))
+    context.fill(cover)
+    context.endPDFPage()
+    context.closePDF()
+  }
+
   private func cover(_ title: String = "Example", _ picture: String? = nil, box: Box = .fat,
                      height: Int = 2048) -> Cover {
     Cover(of: Game(file: "Example.zip", title: title, box: box),
@@ -72,6 +87,20 @@ final class CoverTests {
     write("Side.png", 620, 1000, orientation: 6)
     let side = cover("Example", "Side.png").levels()[0]
     #expect(side.width == 1015 && side.height == 635)
+  }
+
+  @Test("A PDF is as sharp as the shelf gets, and the printer's sheet around the cover stays out")
+  func pdf() throws {
+    writeSheet("Example.pdf")
+    let image = cover("Example", "Example.pdf").levels()[0]
+    try #require((3260...3268).contains(image.width) && (2085...2095).contains(image.height))
+    let pixel = pixels(image)
+    for (x, y) in [(0, 0), (image.width - 1, image.height - 1)] {
+      #expect(pixel(x, y) == [38, 38, 38], "\(x), \(y)")
+    }
+    for (x, y) in [(30, 30), (1600, 1000), (image.width - 31, image.height - 31)] {
+      #expect(pixel(x, y) == [200, 100, 50], "\(x), \(y)")
+    }
   }
 
   @Test("Without a picture that can be read, the app draws the cover")
